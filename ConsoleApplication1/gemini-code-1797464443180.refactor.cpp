@@ -1,17 +1,11 @@
 ﻿#include <stdio.h>
 
-void modify(int *a, int b) {
-	*a += b;
-	b += 10;
-}
-
 int main(void) {
 	int x = 5;
-	int y = 3;
-	int *p = &x;
+	const int y = 3;
 
-	modify(p, y);
-	printf("x = %d, y = %d\n", x, y);
+	x += 3;
+	printf("x = %d, y = %d\n", x, y);// 8, 3
 
 	return 0;
 }
