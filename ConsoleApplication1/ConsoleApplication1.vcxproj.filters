@@ -27,5 +27,11 @@
     <ClCompile Include="gemini-code-1797467114534.refactor.cpp">
       <Filter>ソース ファイル</Filter>
     </ClCompile>
+    <ClCompile Include="gemini-code-1797469618893.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="gemini-code-1797469618893.refactor.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
